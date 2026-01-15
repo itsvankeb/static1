@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg {
+    background-image: url("https://imgs.search.brave.com/V62HP-0SDD5GdVyFgeiNYLOW1-kcOPuYgvLxdHQH2xA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS1waG90by9v/cGVuZWQtYm9vay1k/YXJrLWJhY2tncm91/bmRfMjMtMjE0Nzc2/NzYzMy5qcGc_c2Vt/dD1haXNfaHlicmlk/Jnc9NzQwJnE9ODA");
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    font-family: Roboto;
+}
+
+.h1 {
+    color: white;
+    font-size: 45px;
+    text-align: center;
+}
+
+.p1 {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+.con2 {
+    color: white;
+    font-size: 20px;
+}
+
+.button {
+    height: 35px;
+    width: 80px;
+    background-color: orange;
+    border-width: 1px;
+    color: white;
+    font-size: 18px;
+}
+
+.buttoncon {
+    text-align: center;
+    color: white;
+}
+
+.p3 {
+    text-decoration: underline;
+}
